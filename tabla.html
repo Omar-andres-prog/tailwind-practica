@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+
+<body class="bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-white">
+
+    <div class="max-w-6xl mx-auto px-6">
+
+        <!-- HEADER -->
+        <header class="flex justify-between items-center py-6">
+            <nav class="flex gap-6 font-semibold">
+                <a href="index.html" class="text-cyan-600 dark:text-cyan-400">Inicio</a>
+                <a href="tabla.html" class="text-cyan-600 dark:text-cyan-400">Tabla</a>
+                <a href="formulario.html" class="text-cyan-600 dark:text-cyan-400">Formulario</a>
+            </nav>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙 / ☀️
+            </button>
+        </header>
+
+        <!-- MAIN -->
+        <main class="mt-10">
+
+            <h1 class="text-3xl font-bold text-cyan-600 dark:text-cyan-400 text-center mb-2">
+                Tabla de Alumnos
+            </h1>
+
+            <p class="text-center text-slate-600 dark:text-slate-400 mb-8">
+                Listado de alumnos registrados
+            </p>
+
+            <!-- BUSCADOR -->
+            <div class="flex justify-center mb-8">
+                <input id="search" type="text" placeholder="🔍 Buscar alumno..."
+                    class="w-full md:w-1/2 p-3 rounded-lg bg-white dark:bg-slate-800 outline-none">
+            </div>
+
+            <!-- TABLA -->
+            <div class="overflow-x-auto">
+                <table class="w-full rounded-xl overflow-hidden">
+                    <thead class="bg-slate-200 dark:bg-slate-800 text-cyan-600 dark:text-cyan-400">
+                        <tr>
+                            <th class="p-4 text-left">Nombre</th>
+                            <th class="p-4 text-left">Apellidos</th>
+                            <th class="p-4 text-left">Teléfono</th>
+                            <th class="p-4 text-left">Email</th>
+                            <th class="p-4 text-center">Sexo</th>
+                            <th class="p-4 text-center">Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tableBody" class="bg-slate-100 dark:bg-slate-700"></tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/table.js"></script>
+
+</html>

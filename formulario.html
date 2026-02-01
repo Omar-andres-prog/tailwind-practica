@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-white">
+
+    <div class="max-w-6xl mx-auto px-6">
+
+        <header class="flex justify-between items-center py-6">
+            <nav class="flex gap-6 font-semibold">
+                <a href="index.html" class="text-cyan-600 dark:text-cyan-400">Inicio</a>
+                <a href="tabla.html" class="text-cyan-600 dark:text-cyan-400">Tabla</a>
+                <a href="formulario.html" class="text-cyan-600 dark:text-cyan-400">Formulario</a>
+            </nav>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙 / ☀️
+            </button>
+        </header>
+
+        <main class="mt-10">
+            <h1 class="text-3xl font-bold text-cyan-600 dark:text-cyan-400 text-center mb-6">
+                Nuevo Alumno
+            </h1>
+
+            <form class="max-w-xl mx-auto bg-white dark:bg-slate-800 p-8 rounded-xl">
+                <input class="w-full p-3 mb-4 rounded bg-slate-100 dark:bg-slate-700 outline-none" placeholder="Nombre">
+                <input class="w-full p-3 mb-4 rounded bg-slate-100 dark:bg-slate-700 outline-none"
+                    placeholder="Apellidos">
+                <input class="w-full p-3 mb-4 rounded bg-slate-100 dark:bg-slate-700 outline-none"
+                    placeholder="Teléfono">
+                <input class="w-full p-3 mb-4 rounded bg-slate-100 dark:bg-slate-700 outline-none" placeholder="Email">
+
+                <select class="w-full p-3 mb-6 rounded bg-slate-100 dark:bg-slate-700 outline-none">
+                    <option>Sexo</option>
+                    <option>M</option>
+                    <option>F</option>
+                </select>
+
+                <button class="w-full bg-cyan-600 hover:bg-cyan-700 text-white py-3 rounded">
+                    Guardar Alumno
+                </button>
+            </form>
+        </main>
+
+    </div>
+
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

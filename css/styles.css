@@ -1,0 +1,42 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  font-family: system-ui, sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: #22d3ee;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* BOTÓN TEMA */
+.theme-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  background-color: #22d3ee;
+  border: none;
+  cursor: pointer;
+}
+
+/* TITULOS */
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #22d3ee;
+}
